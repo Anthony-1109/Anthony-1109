@@ -1,9 +1,10 @@
 ## Hello 👋, I am Anthony
 
-I am currently a junior working towards a Bachelor of Science in CS  at UIC. I want to get a job in the data analytics/data science field.
+I am currently a junior working towards a Bachelor of Science in CS  at UIC.  I am currently looking for a data analytics/data science internship. I want to get a job in the data analytics/data science field.
 
-🌱 I’m currently learning C++, C, Python <br>
-📫 How to reach me: email- anthonygregory335@gmail.com <br>
+🌱 I’m currently learning C++, C, Python, and SQL <br>
+📫 How to reach me: email- anthonygregory335@gmail.com LinkedIn- https://www.linkedin.com/in/anthony-gregory-0517s1109/ <br>
+
 
 <!--
 **Anthony-1109/Anthony-1109** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
