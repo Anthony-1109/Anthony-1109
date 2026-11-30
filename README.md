@@ -4,8 +4,8 @@ I am currently a junior working towards a Bachelor of Science in CS  at UIC.  I 
 
 🌱 I’m currently learning C++, C, Python, and SQL <br>
 📫 How to reach me: <br>
-  email- anthonygregory335@gmail.com <br>
-  LinkedIn- https://www.linkedin.com/in/anthony-gregory-0517s1109/ <br>
+ > email- anthonygregory335@gmail.com <br>
+ > LinkedIn- https://www.linkedin.com/in/anthony-gregory-0517s1109/ <br>
   
 <!--
 **Anthony-1109/Anthony-1109** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
